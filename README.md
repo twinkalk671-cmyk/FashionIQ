@@ -5,11 +5,11 @@ FashionIQ is a fashion-focused data analytics project desingned to explore fashi
 
 
 ## Technology Stack 
--python
--pandas
--NumPy
--Git and GitHub
--VS Code
+- python
+- pandas
+- NumPy
+- Git and GitHub
+- VS Code
 
 ## Project Status
 Under Development
