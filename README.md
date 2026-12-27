@@ -1,5 +1,6 @@
 # FashionIQ — Fashion Retail Intelligence & Analytics
-
+## Live Demo
+[Launch FashionIQ Dashboard](https://fashioniq-analytics.streamlit.app/)
 ## Project Overview
 FashionIQ is an interactive fashion retail analytics dashboard designed to analyze sales performance, customer satisfaction, purchasing patterns, and historical revenue trends using data analytics and machine learning.
 
@@ -53,7 +54,7 @@ streamlit run dashboard/app.py
 
 ## Limitations
 The forecasting model is a baseline statistical model. Prediction reliability depends on historical data quality, availability, and completeness. Forecasts are estimates, not guaranteed business outcomes.
-
+A negative R² score indicates poor predictive performance. The forecasting module is intended for exploratory analysis rather than production-level business decisions.
 ## Future Scope
 - Advanced forecasting algorithms
 - Customer behavior prediction
