@@ -409,7 +409,8 @@ if results is not None:
     ml_col1.metric("MAE", f"${mae:,.2f}")
     ml_col2.metric("RMSE", f"${rmse:,.2f}")
     ml_col3.metric("R² Score", f"{r2:.4f}")
-
+    if r2<0:
+        st.warning("Forcast reliability is low.Predictions are exploratory and should not be used for business decisions.")
 else:
     st.warning("Insufficient data for model evaluation.")
 # Download filtered data
